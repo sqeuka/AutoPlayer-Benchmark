@@ -1,0 +1,55 @@
+[
+  {
+    "name": "AstraKeys",
+    "repo": "sqeuka/AstraKeys",
+    "category": [
+      "autoplayer",
+      "midi-tools"
+    ]
+  },
+  {
+    "name": "HuMidi",
+    "repo": "smyGitt/HuMidi-Roblox-Piano-Autoplayer",
+    "category": [
+      "autoplayer",
+      "midi-tools"
+    ]
+  },
+  {
+    "name": "MIDIPlusPlus",
+    "repo": "Zephkek/MIDIPlusPlus",
+    "category": [
+      "autoplayer",
+      "midi-tools"
+    ]
+  },
+  {
+    "name": "RAMP",
+    "repo": "M7xt719/RAMP",
+    "category": [
+      "midi-tools"
+    ]
+  },
+  {
+    "name": "nanoMIDIPlayer",
+    "repo": "NotHammer043/nanoMIDIPlayer",
+    "category": [
+      "autoplayer",
+      "midi-tools"
+    ]
+  },
+  {
+    "name": "roblox-auto-piano",
+    "repo": "flundar/roblox-auto-piano",
+    "category": [
+      "autoplayer"
+    ]
+  },
+  {
+    "name": "Roblox-Piano-Player",
+    "repo": "ntw-cts/Roblox-Piano-Player",
+    "category": [
+      "autoplayer"
+    ]
+  }
+]
